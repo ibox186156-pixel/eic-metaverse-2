@@ -1,0 +1,141 @@
+{
+  "roles": [
+    {
+      "id": "guest",
+      "name": "Guest Explorer",
+      "description": "Browse one mission before registration."
+    },
+    {
+      "id": "student",
+      "name": "Registered Student",
+      "description": "Build a Career Passport and unlock role-fit guidance."
+    },
+    {
+      "id": "insider",
+      "name": "Intern / TLS / Campus Star",
+      "description": "Receive ambassador tasks, referrals, and community challenges."
+    },
+    {
+      "id": "offeree",
+      "name": "Offeree",
+      "description": "Join pre-onboarding learning and advocacy moments."
+    }
+  ],
+  "missions": [
+    {
+      "id": "medtech-or",
+      "zone": "MedTech Mission",
+      "title": "Support a Surgical Decision",
+      "duration": "7 min",
+      "difficulty": "Scenario",
+      "summary": "Step into a surgical support scenario and choose how to communicate product value, safety, and clinical empathy.",
+      "signals": ["MedTech Interest", "Clinical Communication", "Customer Empathy"],
+      "reward": "MedTech Explorer badge",
+      "recommendedRole": "Medical Technology Sales Trainee"
+    },
+    {
+      "id": "pharma-trial",
+      "zone": "Innovative Medicine Mission",
+      "title": "Decode a Trial Journey",
+      "duration": "6 min",
+      "difficulty": "Case",
+      "summary": "Map a patient-centered clinical trial workflow and identify the right compliance action.",
+      "signals": ["Innovative Medicine Interest", "Compliance Awareness", "Research Curiosity"],
+      "reward": "Trial Navigator badge",
+      "recommendedRole": "Global Trial Associate"
+    },
+    {
+      "id": "supply-rescue",
+      "zone": "Supply Chain Mission",
+      "title": "Protect the Healthcare Supply Line",
+      "duration": "5 min",
+      "difficulty": "Simulation",
+      "summary": "Balance quality, speed, inventory, and patient impact during a simulated supply disruption.",
+      "signals": ["Supply Chain Interest", "Operational Judgment", "Quality Mindset"],
+      "reward": "Supply Resilience badge",
+      "recommendedRole": "Supply Chain Management Trainee"
+    },
+    {
+      "id": "finance-growth",
+      "zone": "Business Strategy Mission",
+      "title": "Build a Growth Case",
+      "duration": "5 min",
+      "difficulty": "Challenge",
+      "summary": "Read a simple business dashboard and decide where a healthcare business should invest next.",
+      "signals": ["Finance Interest", "Business Acumen", "Data Curiosity"],
+      "reward": "Growth Analyst badge",
+      "recommendedRole": "Finance Summer Intern"
+    },
+    {
+      "id": "tldp-ai",
+      "zone": "Technology Mission",
+      "title": "Design an AI Care Assistant",
+      "duration": "8 min",
+      "difficulty": "Prototype",
+      "summary": "Prioritize privacy, safety, and usability for an AI-enabled digital health workflow.",
+      "signals": ["Technology Interest", "AI Literacy", "Human-Centered Design"],
+      "reward": "Future Tech Builder badge",
+      "recommendedRole": "Technology Leadership Development Program"
+    },
+    {
+      "id": "campus-growth",
+      "zone": "Campus Growth Mission",
+      "title": "Launch a School Quest",
+      "duration": "4 min",
+      "difficulty": "Activation",
+      "summary": "Create a school challenge code and invite classmates to a J&J career event.",
+      "signals": ["Campus Influence", "Referral Source", "Leadership Signal"],
+      "reward": "Campus Builder badge",
+      "recommendedRole": "Campus Star / TLS Community"
+    }
+  ],
+  "events": [
+    {
+      "id": "career-day",
+      "title": "Health Future Career Day",
+      "date": "2026-07-18",
+      "format": "Metaverse live event",
+      "description": "Live stage, recruiter office hours, employee avatar stories, and role-fit rooms."
+    },
+    {
+      "id": "resume-lab",
+      "title": "Career Passport Resume Lab",
+      "date": "2026-07-25",
+      "format": "Online workshop",
+      "description": "Turn mission outcomes into a stronger resume and application story."
+    },
+    {
+      "id": "campus-stars",
+      "title": "Campus Stars Growth Sprint",
+      "date": "2026-08-02",
+      "format": "Ambassador challenge",
+      "description": "School code leaderboard, club activation kits, and referral milestones."
+    }
+  ],
+  "leaderboard": [
+    {
+      "school": "Fudan University",
+      "questCompletions": 418,
+      "eventRegistrations": 126,
+      "referrals": 83
+    },
+    {
+      "school": "Shanghai Jiao Tong University",
+      "questCompletions": 392,
+      "eventRegistrations": 118,
+      "referrals": 79
+    },
+    {
+      "school": "Zhejiang University",
+      "questCompletions": 351,
+      "eventRegistrations": 101,
+      "referrals": 66
+    },
+    {
+      "school": "Nanjing University",
+      "questCompletions": 298,
+      "eventRegistrations": 94,
+      "referrals": 58
+    }
+  ]
+}

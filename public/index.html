@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EiC Metaverse 2.0</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#hero" aria-label="EiC Metaverse 2.0 home">
+          <span class="brand-mark">J&J</span>
+          <span>
+            <strong>EiC Metaverse 2.0</strong>
+            <small>Health Future Quest Engine</small>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#quest">Quest</a>
+          <a href="#passport">Passport</a>
+          <a href="#events">Events</a>
+          <a href="#pipeline">Pipeline</a>
+        </nav>
+        <button class="icon-button" id="themeToggle" aria-label="Toggle theme">◐</button>
+      </header>
+
+      <main>
+        <section class="hero" id="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Campus recruiting + employer brand, designed as a playable journey</p>
+            <h1>Help students discover why they fit J&J before they apply.</h1>
+            <p class="hero-text">
+              Health Future Quest turns brand exploration, job understanding, event participation,
+              and talent pipeline signals into one mobile-first campus metaverse experience.
+            </p>
+            <div class="hero-actions">
+              <button class="primary" data-scroll="#quest">Start Quest</button>
+              <button class="secondary" data-scroll="#pipeline">View Recruiter Console</button>
+            </div>
+          </div>
+          <aside class="hero-panel" aria-label="Product metrics">
+            <div class="metric-strip">
+              <div><strong>6</strong><span>role missions</span></div>
+              <div><strong>4</strong><span>identity paths</span></div>
+              <div><strong>5</strong><span>talent signals</span></div>
+            </div>
+            <div class="journey">
+              <span>Enter</span>
+              <span>Explore</span>
+              <span>Match</span>
+              <span>Engage</span>
+              <span>Apply</span>
+              <span>Advocate</span>
+            </div>
+          </aside>
+        </section>
+
+        <section class="workspace">
+          <aside class="side-panel" id="passport">
+            <div class="panel-header">
+              <span class="section-kicker">Career Passport</span>
+              <button class="mini-button" id="resetDemo">Reset</button>
+            </div>
+            <form class="profile-form" id="profileForm">
+              <label>
+                Name
+                <input name="name" value="Future Talent" autocomplete="name" />
+              </label>
+              <label>
+                School
+                <input name="school" value="Fudan University" autocomplete="organization" />
+              </label>
+              <label>
+                Major
+                <input name="major" value="Biomedical Engineering" />
+              </label>
+              <label>
+                Graduation
+                <select name="graduation">
+                  <option>2026</option>
+                  <option selected>2027</option>
+                  <option>2028</option>
+                  <option>2029</option>
+                </select>
+              </label>
+              <label>
+                Identity
+                <select name="role">
+                  <option value="student">Registered Student</option>
+                  <option value="guest">Guest Explorer</option>
+                  <option value="insider">Intern / TLS / Campus Star</option>
+                  <option value="offeree">Offeree</option>
+                </select>
+              </label>
+              <label class="checkbox-row">
+                <input name="consentAccepted" type="checkbox" value="true" checked />
+                I agree to create a demo Career Passport and understand that real deployment requires J&J privacy review.
+              </label>
+              <button class="primary full" type="submit">Create Passport</button>
+            </form>
+
+            <div class="passport-card">
+              <div>
+                <small>Current profile</small>
+                <h2 id="passportName">Guest Explorer</h2>
+                <p id="passportMeta">Create a passport to unlock recommendations.</p>
+              </div>
+              <div class="badge-list" id="badgeList"></div>
+            </div>
+
+            <div class="signal-box">
+              <h3>Talent Signal Tags</h3>
+              <div id="signalList" class="tag-cloud"></div>
+            </div>
+          </aside>
+
+          <section class="main-panel">
+            <div class="section-title">
+              <span class="section-kicker">Health Future Quest</span>
+              <h2>Choose a mission and generate role-fit evidence.</h2>
+            </div>
+
+            <div class="map" id="quest">
+              <div class="map-core">
+                <strong>J&J Career Hub</strong>
+                <span>Brand story, events, role matching, and recruiter touchpoints</span>
+              </div>
+              <div class="orbit orbit-one"></div>
+              <div class="orbit orbit-two"></div>
+            </div>
+
+            <div class="mission-grid" id="missionGrid"></div>
+
+            <div class="match-panel">
+              <div>
+                <span class="section-kicker">Skill Matching</span>
+                <h2>Turn curiosity into a recommended campus path.</h2>
+              </div>
+              <form id="matchForm" class="match-form">
+                <label>
+                  Interest
+                  <select name="interest">
+                    <option value="medtech">Clinical impact and customer-facing work</option>
+                    <option value="medicine">Research, trials, and patient pathways</option>
+                    <option value="supply">Operations, quality, and resilient systems</option>
+                    <option value="finance">Business growth and commercial strategy</option>
+                    <option value="technology">AI, data, and digital health products</option>
+                  </select>
+                </label>
+                <label>
+                  Work style
+                  <select name="workStyle">
+                    <option>Structured problem solving</option>
+                    <option>Human-centered collaboration</option>
+                    <option>Fast experiment and iteration</option>
+                  </select>
+                </label>
+                <button class="primary" type="submit">Generate Match</button>
+              </form>
+              <div class="recommendation" id="recommendation">Create a passport, then run matching.</div>
+            </div>
+          </section>
+        </section>
+
+        <section class="events" id="events">
+          <div class="section-title">
+            <span class="section-kicker">Live Conversion</span>
+            <h2>Convert quest engagement into real recruiting touchpoints.</h2>
+          </div>
+          <div class="event-grid" id="eventGrid"></div>
+        </section>
+
+        <section class="growth">
+          <div class="section-title">
+            <span class="section-kicker">Campus Growth Network</span>
+            <h2>Make each school, club, and ambassador measurable.</h2>
+          </div>
+          <div class="growth-layout">
+            <form id="referralForm" class="code-card">
+              <label>
+                Activate a school or ambassador code
+                <input name="code" value="CAMPUS-FDU-HEALTH" />
+              </label>
+              <button class="primary" type="submit">Claim Code</button>
+              <p>Codes connect offline posters, society channels, and event QR traffic to candidate journeys.</p>
+            </form>
+            <div class="leaderboard" id="leaderboard"></div>
+          </div>
+        </section>
+
+        <section class="pipeline" id="pipeline">
+          <div class="section-title">
+            <span class="section-kicker">Recruiter Console</span>
+            <h2>Prioritize follow-up without black-box scoring.</h2>
+          </div>
+          <div class="pipeline-table" id="pipelineTable"></div>
+        </section>
+      </main>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>

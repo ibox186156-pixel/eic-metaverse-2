@@ -1,0 +1,20 @@
+{
+  "name": "eic-metaverse-2",
+  "version": "1.0.0",
+  "description": "A web-first Johnson & Johnson campus recruiting metaverse prototype.",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "node server/index.js",
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "campus-recruiting",
+    "metaverse",
+    "talent-pipeline",
+    "employer-branding"
+  ],
+  "author": "EiC Metaverse 2.0 Product Team",
+  "license": "UNLICENSED",
+  "private": true
+}
